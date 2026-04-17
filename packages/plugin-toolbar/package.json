@@ -16,6 +16,8 @@
     "build": "tsup src/index.ts --format esm --dts --clean"
   },
   "dependencies": {
-    "@nexus/core": "workspace:*"
+    "@nexus/core": "workspace:*",
+    "@codemirror/state": "^6.5.2",
+    "@codemirror/view": "^6.36.1"
   }
 }
